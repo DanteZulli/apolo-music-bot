@@ -18,7 +18,7 @@ ext {
     jdaVersion = '6.7.0'
     lavaplayerVersion = '2.2.7'
     lavalinkYoutubeVersion = '1.18.2'
-    jdaveVersion = '0.1.8'
+    jdaveVersion = '0.1.9'
     logstashEncoderVersion = '9.0'
 }
 
